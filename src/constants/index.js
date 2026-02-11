@@ -1,0 +1,14 @@
+export { NAV_LINKS, SITE_NAME, SITE_TAGLINE, CTA_PRIMARY, CTA_SECONDARY } from './navigation';
+export { STARTUP_PROBLEMS, SERVICES_SUMMARY, HOW_WE_WORK_STEPS, TECH_TRENDS } from './homeData';
+export { SERVICE_DETAILS, ENGAGEMENT_MODELS } from './servicesData';
+export { CLIENT_PROJECTS, INTERNAL_PROJECTS } from './projectsData';
+export { CASE_STUDY_CATEGORIES, CASE_STUDIES } from './caseStudiesData';
+export {
+    STARTUP_STAGES,
+    WHAT_YOU_GET,
+    ENGAGEMENT_TIMELINE,
+    ABOUT_VALUES,
+    TEAM_SKILLS,
+    FREE_REVIEW_ITEMS,
+    STARTUP_STAGE_OPTIONS,
+} from './aboutData';
